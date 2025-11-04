@@ -1,0 +1,59 @@
+ID,Etablissements,Region,latitude,longitude
+1,Institut des Techniciens Spécialisés en Agriculture de Larache,Tanger-Tetouan-Al-Hoceima,35.18087813,-6.113780281
+2,Institut Technique Agricole d’Izemouren,Tanger-Tetouan-Al-Hoceima,35.24320058,-4.026098061
+3,Centre de Qualification Agricole de ksar El kebir,Tanger-Tetouan-Al-Hoceima,35.00484461,-5.904905713
+4,Institut des Techniciens Spécialisés en Agriculture de Tétouan,Tanger-Tetouan-Al-Hoceima,35.57839187,-5.392080949
+5,Institut des techniciens spécialisés en agriculture ITSA-Dakhla,Dakhla-Oued Ed-Da b,23.77891296,-15.90300716
+6,Institut des Techniciens Spécialisés en Agriculture de Laâyoune,Laâyoune-Sakia El  mra,27.12887842,-13.15611709
+7,Institut des Techniciens Spécialisés en Agriculture de Guelmim,Guelmim-Oued Noun,28.96953699,-10.056894
+8,Institut Technique Agricole de Taroudant,Souss-Massa,30.49141543,-8.839707587
+9,Institut des Techniciens Spécialisés en Agriculture d’Ouled Teïma,Souss-Massa,30.38694479,-9.226722582
+10,Institut Technique Agricole de Sidi Bibi,Souss-Massa,30.18890937,-9.538686938
+11,Centre de Qualification Agricole de Tiznit,Souss-Massa,29.68349316,-9.732053428
+12,Complexe Horticole d’Agadir,Souss-Massa,30.35560539,-9.478761702
+13,nstitut des Techniciens Spécialisés en Agriculture d’Ait Melloul,Souss-Massa,30.35645321,-9.475973223
+14,Centre de Qualification Agricole de Kelâat M’Gouna,Drâa-Tafilalet,31.23598704,-6.122748599
+15,Institut des Techniciens Spécialisés en Agriculture d’Errachidia,Drâa-Tafilalet,31.93390315,-4.455132406
+16,CQA Ouled Bougrine,Marrakech-Safi,32.11181498,-7.407439162
+17,ITSA Souihla,Marrakech-Safi,31.6753917,-8.204801077
+18,Lycée Agricole Jemâa Shaim,Marrakech-Safi,32.34718849,-8.829907964
+19,Institut des Techniciens Chichaoua,Marrakech-Safi,31.53554683,-8.765357131
+20,IPSMGCA,Casablanca-Settat,33.89879702,-7.318217934
+21,Institut des Techniciens Khmiss Zemamra,Casablanca-Settat,33.19421933,-8.818180464
+22,ITSA Ain Jemaa,Casablanca-Settat,33.72473513,-7.744840363
+23,ITSA Ouled Moumen,Casablanca-Settat,33.13403051,-6.81869599
+24,Institut des Techniciens Chaouia,Casablanca-Settat,33.19585039,-7.392040294
+25,Institut des Techniciens Khmiss Mettouh,Casablanca-Settat,32.87808324,-8.177298651
+26,Institut des Techniciens de Fquih Ben Salah,Béni Mellal-Khénifra,32.51643372,-6.66433611
+27,ITSA de  Fquih Ben Salah,Béni Mellal-Khénifra,32.51619761,-6.664222995
+28,ITSA de Sidi Hammadi,Béni Mellal-Khénifra,32.28956706,-6.567628971
+29,Centre de Qualification Agricole d’Oulmès,Rabat-Salé-Kénitra,33.41841079,-6.010953931
+30,Institut National de la Recherche Agronomique,Rabat-Salé-Kénitra,34.00941146,-6.850266249
+31,Institut Royal des Techniciens Spécialisés des Eaux et Forêts,Rabat-Salé-Kénitra,34.04826913,-6.796574602
+32,Ecole d’Agriculture de Temara,Rabat-Salé-Kénitra,33.87308789,-6.92434644
+33,Lycée Agricole de Machraa Belksiri,Rabat-Salé-Kénitra,34.57844227,-5.940359382
+34,Institut des Techniciens Spécialisés en Agriculture de Temara,Rabat-Salé-Kénitra,33.869644,-6.919276322
+35,Institut Royal des Techniciens Spécialisés en Elevage de Fouarat,Rabat-Salé-Kénitra,34.25796961,-6.532196843
+36,Centre de Qualification Agricole de Sidi Allal Tazi,Rabat-Salé-Kénitra,34.53540218,-6.329091935
+37,Institut des Techniciens Spécialisés en Mécanique Agricole et Equipement Rural de Bouknadel,Rabat-Salé-Kénitra,34.10266857,-6.765309644
+38,Centre de Qualificat Agricole de Nouirat,Rabat-Salé-Kénitra,34.5494023,-6.319730984
+39,Ecole Nationale Forestière d’ingénieurs,Rabat-Salé-Kénitra,34.04184459,-6.801666316
+40,Institut Agronomique et Vétérinaire Hassan II,Rabat-Salé-Kénitra,33.97683612,-6.866819919
+41,Institut Technique Agricole de Machraa Belksiri,Rabat-Salé-Kénitra,34.57857477,-5.940627602
+42,Institut Technique Agricole deTiflet,Rabat-Salé-Kénitra,33.8170407,-6.333684547
+43,Institut des techniciens spécialisés en génie rural et topographie,Fès-Meknès,33.87610011,-5.54460927
+44,Institut des techniciens spécialisés en horticulture de Meknès,Fès-Meknès,33.8763388,-5.545263673
+45,Institut des techniciens agricoles Oued Mlil,Fès-Meknès,34.31800152,-4.272522469
+46,Institut des techniciens agricoles Ain Taoujtate,Fès-Meknès,33.93532918,-5.217079283
+47,Centre de qualification agricole Missour,Fès-Meknès,33.27759373,-3.911014864
+48,Centre de qualification agricole Menzel,Fès-Meknès,33.86500088,-4.471407382
+49,Ecole nationale d’agriculture de Meknès,Fès-Meknès,33.84363922,-5.476563941
+50,Centre de qualification agricole Bouderbala,Fès-Meknès,33.8167807,-5.271293765
+51,Centre de Qualification Agricole de Teztotene,Oriental,35.04342609,-1.778728434
+52,Centre de Qualification Agricole de Taourirt,Oriental,34.43740454,-2.955667327
+53,Centre de Qualification Agricole de Midar,Oriental,34.9411906,-3.523885196
+54,Lycée Agricole de Berkane,Oriental,34.95050004,-2.326688556
+55,Institut Technique Agricole de Berkane,Oriental,34.99019028,-2.324908592
+56,Institut des Techniciens Spécialisés en Agriculture de Zraib,Oriental,34.99023035,-2.326855879
+57,Centre de Qualification Agricole de Bouchtat,Oriental,34.69617271,-1.873982489
+,,,,
